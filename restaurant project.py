@@ -261,32 +261,32 @@ s.configure('orderTransaction.TLabel',
 
 # region Images
 # Top Banner images
-LogoImageObject = Image.open("Binary Logo.png").resize((130, 130))
+LogoImageObject = Image.open("images/Binary Logo.png").resize((130, 130))
 LogoImage = ImageTk.PhotoImage(LogoImageObject)
 
-TopBannerImageObject = Image.open("restaurant top banner.png").resize((800, 130))
+TopBannerImageObject = Image.open("images/restaurant top banner.png").resize((800, 130))
 TopBannerImage = ImageTk.PhotoImage(TopBannerImageObject)
 
 # Menu images
-displayDefaultImageObject = Image.open("display - Default.png").resize((350,360))
+displayDefaultImageObject = Image.open("images/display - Default.png").resize((350,360))
 displayDefaultImage = ImageTk.PhotoImage(displayDefaultImageObject)
 
-calamariImageObject = Image.open("fried calamari.png").resize((350,334))
+calamariImageObject = Image.open("images/fried calamari.png").resize((350,334))
 calamariImage = ImageTk.PhotoImage(calamariImageObject)
 
-burgerImageObject = Image.open("beach burger.png").resize((350,334))
+burgerImageObject = Image.open("images/beach burger.png").resize((350,334))
 burgerImage = ImageTk.PhotoImage(burgerImageObject)
 
-salmonImageObject = Image.open("salmon wild rice.png").resize((350,334))
+salmonImageObject = Image.open("images/salmon wild rice.png").resize((350,334))
 salmonImage = ImageTk.PhotoImage(salmonImageObject)
 
-shrimpImageObject = Image.open("shrimp tacos.png").resize((350,334))
+shrimpImageObject = Image.open("images/shrimp tacos.png").resize((350,334))
 shrimpImage = ImageTk.PhotoImage(shrimpImageObject)
 
-sushiImageObject = Image.open("sushi platter.png").resize((350,334))
+sushiImageObject = Image.open("images/sushi platter.png").resize((350,334))
 sushiImage = ImageTk.PhotoImage(sushiImageObject)
 
-empanadasImageObject = Image.open("empanadas.png").resize((350,334))
+empanadasImageObject = Image.open("images/empanadas.png").resize((350,334))
 empanadasImage = ImageTk.PhotoImage(empanadasImageObject)
 
 #endregion
