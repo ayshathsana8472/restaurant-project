@@ -204,7 +204,7 @@ def order():
     for item in transaction_list:
         item += "$ "
 
-    with open(new_receipt, 'w') as file:
+    with open(f"receipts/{new_receipt}", 'w') as file:
         file.write("The Binary")
         file.write("\n")
         file.write("________________________________________________________")

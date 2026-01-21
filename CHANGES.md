@@ -2,6 +2,16 @@
 
 ## Changes Made (January 21, 2026)
 
+### Update 2: Receipts Organization (13:15 IST)
+- **Created** a new `receipts/` folder for order receipts
+- **Moved** all 13 BIN_* receipt files to `receipts/`
+- **Updated** `restaurant project.py` to save new receipts in `receipts/` folder
+- **Tested** application - works perfectly!
+
+---
+
+### Update 1: Image Organization (12:38 IST)
+
 ### 1. Image Organization
 - **Created** a new `images/` folder to organize all image assets
 - **Moved** all 9 PNG image files from the root directory to `images/`:
